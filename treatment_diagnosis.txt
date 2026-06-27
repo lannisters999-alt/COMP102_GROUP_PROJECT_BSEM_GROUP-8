@@ -1,0 +1,23 @@
+INSERT INTO treatments
+(diagnosis_id, medication, dosage, frequency, treatment_plan, notes)
+VALUES
+(1,'Coartem','4 Tablets','Twice Daily','Take for 3 days','Drink plenty of water'),
+(2,'Ciprofloxacin','500mg','Twice Daily','Take for 7 days','Complete the full course'),
+(3,'Amlodipine','5mg','Once Daily','Monitor blood pressure regularly','Reduce salt intake'),
+(4,'Hydrocortisone Cream','Apply Thin Layer','Twice Daily','Apply for 14 days','Avoid scratching affected area'),
+(5,'Ibuprofen','400mg','Three Times Daily','Take for 5 days','Rest the injured leg'),
+(6,'Folic Acid','5mg','Once Daily','Continue throughout pregnancy','Attend monthly antenatal visits'),
+(7,'Paracetamol','500mg','Three Times Daily','Take when headache occurs','Avoid stress and dehydration'),
+(8,'Amoxicillin','500mg','Three Times Daily','Take for 7 days','Maintain good oral hygiene'),
+(9,'Sertraline','50mg','Once Daily','Review after one month','Attend counseling sessions'),
+(10,'Azithromycin','500mg','Once Daily','Take for 5 days','Drink plenty of fluids'),
+(11,'Amoxicillin','500mg','Three Times Daily','Take for 7 days','Keep ears dry'),
+(12,'No Medication Required','N/A','N/A','Routine annual screening','Return next year for screening'),
+(13,'Tamsulosin','0.4mg','Once Daily','Increase water intake','Monitor symptoms'),
+(14,'Prescription Glasses','N/A','N/A','Wear glasses daily','Eye review in 12 months'),
+(15,'Silver Sulfadiazine Cream','Apply Thin Layer','Twice Daily','Apply until burns heal','Keep wound clean'),
+(16,'Metformin','500mg','Twice Daily','Take with meals','Exercise and healthy diet'),
+(17,'Lisinopril','10mg','Once Daily','Monitor kidney function','Reduce sodium intake'),
+(18,'Salbutamol Inhaler','2 Puffs','When Needed','Carry inhaler at all times','Avoid asthma triggers'),
+(19,'Appendectomy','N/A','Once','Surgery scheduled immediately','Pre-operative assessment completed'),
+(20,'Paracetamol','500mg','Three Times Daily','Take for 5 days','Rest and stay hydrated');

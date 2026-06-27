@@ -1,0 +1,23 @@
+INSERT INTO diagnoses
+(visit_id, diagnosis_text, diagnosis_date, diagnosis_type, notes)
+VALUES
+(1,'Malaria','2026-07-01 09:20:00','Infectious Disease','Positive malaria test'),
+(2,'Typhoid Fever','2026-07-01 10:30:00','Infectious Disease','Laboratory test confirmed'),
+(3,'Hypertension','2026-07-02 09:00:00','Cardiovascular','Blood pressure elevated'),
+(4,'Eczema','2026-07-02 11:20:00','Dermatology','Prescribed medicated cream'),
+(5,'Leg Fracture','2026-07-03 10:00:00','Orthopedic','Minor fracture detected'),
+(6,'Normal Pregnancy','2026-07-03 11:00:00','Gynecology','Routine antenatal visit'),
+(7,'Migraine','2026-07-04 08:30:00','Neurology','Recurring migraine headaches'),
+(8,'Dental Caries','2026-07-04 09:45:00','Dentistry','Tooth cavity identified'),
+(9,'Anxiety Disorder','2026-07-05 11:15:00','Psychiatry','Patient referred for counseling'),
+(10,'Pneumonia','2026-07-05 12:00:00','Respiratory','Chest X-ray confirmed infection'),
+(11,'Ear Infection','2026-07-06 09:20:00','ENT','Middle ear infection'),
+(12,'Breast Cancer Screening','2026-07-06 10:45:00','Oncology','No abnormal findings'),
+(13,'Kidney Stones','2026-07-07 09:15:00','Urology','Small kidney stones detected'),
+(14,'Myopia','2026-07-07 11:30:00','Ophthalmology','Corrective lenses recommended'),
+(15,'Minor Burns','2026-07-08 10:00:00','Emergency','Burns cleaned and dressed'),
+(16,'Type 2 Diabetes','2026-07-08 11:15:00','Endocrinology','Blood sugar elevated'),
+(17,'Chronic Kidney Disease','2026-07-09 09:30:00','Nephrology','Stage 2 CKD'),
+(18,'Asthma','2026-07-09 10:50:00','Pulmonology','Asthma attack controlled'),
+(19,'Appendicitis','2026-07-10 09:00:00','General Surgery','Surgery recommended'),
+(20,'Seasonal Flu','2026-07-10 11:20:00','General Medicine','Patient advised to rest');

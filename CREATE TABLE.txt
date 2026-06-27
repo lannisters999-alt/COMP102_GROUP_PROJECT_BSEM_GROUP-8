@@ -1,0 +1,153 @@
+-- Create Database
+CREATE DATABASE clinicrecordsystem;
+USE clinicrecordsystem;
+
+-- ==========================
+-- PATIENTS TABLE
+-- ==========================
+CREATE TABLE patients (
+    patient_id INT AUTO_INCREMENT PRIMARY KEY,
+    first_name VARCHAR(100) NOT NULL,
+    last_name VARCHAR(100) NOT NULL,
+    dob DATE NOT NULL,
+    gender VARCHAR(10),
+    address VARCHAR(255),
+    phone VARCHAR(20),
+    email VARCHAR(100),
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+-- ==========================
+-- DOCTORS TABLE
+-- ==========================
+CREATE TABLE doctors (
+    doctor_id INT AUTO_INCREMENT PRIMARY KEY,
+    first_name VARCHAR(100) NOT NULL,
+    last_name VARCHAR(100) NOT NULL,
+    specialty VARCHAR(100),
+    phone VARCHAR(20),
+    email VARCHAR(100),
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+-- ==========================
+-- APPOINTMENTS TABLE
+-- ==========================
+CREATE TABLE appointments (
+    appointment_id INT AUTO_INCREMENT PRIMARY KEY,
+    patient_id INT NOT NULL,
+    doctor_id INT NOT NULL,
+    appointment_date DATETIME NOT NULL,
+    appointment_time TIME,
+    status VARCHAR(20),
+    reason VARCHAR(255),
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT fk_patient
+        FOREIGN KEY (patient_id)
+        REFERENCES patients(patient_id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT fk_doctor
+        FOREIGN KEY (doctor_id)
+        REFERENCES doctors(doctor_id)
+        ON DELETE CASCADE
+);
+
+-- ==========================
+-- VISITS TABLE
+-- ==========================
+CREATE TABLE visits (
+    visit_id INT AUTO_INCREMENT PRIMARY KEY,
+    appointment_id INT NOT NULL,
+    patient_id INT NOT NULL,
+    doctor_id INT NOT NULL,
+    check_in DATETIME,
+    check_out DATETIME,
+    notes VARCHAR(255),
+
+    CONSTRAINT fk_visit_appointment
+        FOREIGN KEY (appointment_id)
+        REFERENCES appointments(appointment_id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT fk_visit_patient
+        FOREIGN KEY (patient_id)
+        REFERENCES patients(patient_id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT fk_visit_doctor
+        FOREIGN KEY (doctor_id)
+        REFERENCES doctors(doctor_id)
+        ON DELETE CASCADE
+);
+
+-- ==========================
+-- DIAGNOSES TABLE
+-- ==========================
+CREATE TABLE diagnoses (
+    diagnosis_id INT AUTO_INCREMENT PRIMARY KEY,
+    visit_id INT NOT NULL,
+    diagnosis_text TEXT,
+    diagnosis_date DATETIME,
+    diagnosis_type VARCHAR(50),
+    notes TEXT,
+
+    CONSTRAINT fk_diagnosis_visit
+        FOREIGN KEY (visit_id)
+        REFERENCES visits(visit_id)
+        ON DELETE CASCADE
+);
+
+-- ==========================
+-- TREATMENTS TABLE
+-- ==========================
+CREATE TABLE treatments (
+    treatment_id INT AUTO_INCREMENT PRIMARY KEY,
+    diagnosis_id INT NOT NULL,
+    medication VARCHAR(255),
+    dosage VARCHAR(100),
+    frequency VARCHAR(100),
+    treatment_plan TEXT,
+    notes TEXT,
+
+    CONSTRAINT fk_treatment_diagnosis
+        FOREIGN KEY (diagnosis_id)
+        REFERENCES diagnoses(diagnosis_id)
+        ON DELETE CASCADE
+);
+
+-- ==========================
+-- MEDICAL RECORDS TABLE
+-- ==========================
+CREATE TABLE medical_records (
+    record_id INT AUTO_INCREMENT PRIMARY KEY,
+    patient_id INT NOT NULL,
+    visit_id INT NOT NULL,
+    diagnosis_id INT NOT NULL,
+    treatment_id INT NOT NULL,
+    record_date DATETIME DEFAULT CURRENT_TIMESTAMP,
+    file_path VARCHAR(255),
+    record_type VARCHAR(50),
+    notes TEXT,
+
+    CONSTRAINT fk_record_patient
+        FOREIGN KEY (patient_id)
+        REFERENCES patients(patient_id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT fk_record_visit
+        FOREIGN KEY (visit_id)
+        REFERENCES visits(visit_id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT fk_record_diagnosis
+        FOREIGN KEY (diagnosis_id)
+        REFERENCES diagnoses(diagnosis_id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT fk_record_treatment
+        FOREIGN KEY (treatment_id)
+        REFERENCES treatments(treatment_id)
+        ON DELETE CASCADE
+);

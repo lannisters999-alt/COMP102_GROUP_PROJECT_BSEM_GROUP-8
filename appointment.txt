@@ -1,0 +1,23 @@
+INSERT INTO appointments
+(patient_id, doctor_id, appointment_date, appointment_time, status, reason)
+VALUES
+(1,1,'2026-07-01 09:00:00','09:00:00','Completed','General Checkup'),
+(2,2,'2026-07-01 10:00:00','10:00:00','Completed','Fever'),
+(3,3,'2026-07-02 08:30:00','08:30:00','Scheduled','Heart Examination'),
+(4,4,'2026-07-02 11:00:00','11:00:00','Completed','Skin Rash'),
+(5,5,'2026-07-03 09:30:00','09:30:00','Completed','Leg Injury'),
+(6,6,'2026-07-03 10:30:00','10:30:00','Scheduled','Pregnancy Checkup'),
+(7,7,'2026-07-04 08:00:00','08:00:00','Completed','Headache'),
+(8,8,'2026-07-04 09:15:00','09:15:00','Completed','Dental Pain'),
+(9,9,'2026-07-05 10:45:00','10:45:00','Cancelled','Depression Consultation'),
+(10,10,'2026-07-05 11:30:00','11:30:00','Completed','Chest X-Ray'),
+(11,11,'2026-07-06 09:00:00','09:00:00','Completed','Ear Infection'),
+(12,12,'2026-07-06 10:15:00','10:15:00','Scheduled','Cancer Screening'),
+(13,13,'2026-07-07 08:45:00','08:45:00','Completed','Kidney Check'),
+(14,14,'2026-07-07 11:00:00','11:00:00','Completed','Eye Examination'),
+(15,15,'2026-07-08 09:30:00','09:30:00','Completed','Emergency Treatment'),
+(16,16,'2026-07-08 10:45:00','10:45:00','Scheduled','Diabetes Review'),
+(17,17,'2026-07-09 09:00:00','09:00:00','Completed','Kidney Disease'),
+(18,18,'2026-07-09 10:30:00','10:30:00','Completed','Breathing Difficulty'),
+(19,19,'2026-07-10 08:30:00','08:30:00','Scheduled','Surgery Consultation'),
+(20,20,'2026-07-10 11:00:00','11:00:00','Completed','Routine Family Checkup');

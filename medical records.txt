@@ -1,0 +1,23 @@
+INSERT INTO medical_records
+(patient_id, visit_id, diagnosis_id, treatment_id, record_date, file_path, record_type, notes)
+VALUES
+(1,1,1,1,'2026-07-01 09:30:00','records/patient_001.pdf','Consultation','Patient treated successfully.'),
+(2,2,2,2,'2026-07-01 10:40:00','records/patient_002.pdf','Consultation','Medication prescribed.'),
+(3,3,3,3,'2026-07-02 09:15:00','records/patient_003.pdf','Follow-up','Blood pressure monitored.'),
+(4,4,4,4,'2026-07-02 11:30:00','records/patient_004.pdf','Consultation','Skin condition improving.'),
+(5,5,5,5,'2026-07-03 10:20:00','records/patient_005.pdf','Emergency','Leg injury stabilized.'),
+(6,6,6,6,'2026-07-03 11:15:00','records/patient_006.pdf','Antenatal','Routine pregnancy visit completed.'),
+(7,7,7,7,'2026-07-04 08:50:00','records/patient_007.pdf','Consultation','Migraine under control.'),
+(8,8,8,8,'2026-07-04 10:05:00','records/patient_008.pdf','Dental','Dental treatment completed.'),
+(9,9,9,9,'2026-07-05 11:35:00','records/patient_009.pdf','Mental Health','Counseling recommended.'),
+(10,10,10,10,'2026-07-05 12:20:00','records/patient_010.pdf','Radiology','Chest infection treated.'),
+(11,11,11,11,'2026-07-06 09:40:00','records/patient_011.pdf','ENT','Ear infection resolved.'),
+(12,12,12,12,'2026-07-06 11:05:00','records/patient_012.pdf','Screening','Cancer screening negative.'),
+(13,13,13,13,'2026-07-07 09:35:00','records/patient_013.pdf','Urology','Kidney stones monitored.'),
+(14,14,14,14,'2026-07-07 11:45:00','records/patient_014.pdf','Eye Care','Prescription glasses issued.'),
+(15,15,15,15,'2026-07-08 10:15:00','records/patient_015.pdf','Emergency','Burns treated successfully.'),
+(16,16,16,16,'2026-07-08 11:30:00','records/patient_016.pdf','Diabetes Clinic','Blood sugar improving.'),
+(17,17,17,17,'2026-07-09 09:45:00','records/patient_017.pdf','Nephrology','Kidney function monitored.'),
+(18,18,18,18,'2026-07-09 11:00:00','records/patient_018.pdf','Respiratory','Asthma symptoms controlled.'),
+(19,19,19,19,'2026-07-10 09:15:00','records/patient_019.pdf','Surgery','Patient scheduled for appendectomy.'),
+(20,20,20,20,'2026-07-10 11:35:00','records/patient_020.pdf','General Medicine','Patient discharged in good health.');
